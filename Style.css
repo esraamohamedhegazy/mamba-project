@@ -1,0 +1,916 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.reveal{
+    opacity: 0;
+    transform: translateY(0.8);
+    transition: 1s;
+
+}
+.reveal.active{
+    opacity: 1;
+    transform: translateY(0);
+}
+body{
+    padding-top: 70px;
+}
+html,body{
+    overflow-x: hidden;
+    behavior: smooth;
+}
+a:hover{
+color: #428BCA;
+
+}
+
+
+a{
+    color: black;
+    text-decoration: none;
+    font-size:22px;
+     
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* header{
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    right: 0;
+   
+    border-bottom: 2px solid gray;
+    /* width: 150px; */
+    /* height: 500px; */
+
+/* } */ */
+  /* /* .hero-section { */
+    /* position: relative; */
+    /* width: 100%;
+    height: 100vh;
+    background-image: url(./hero-carousel-1.jpg);
+    background-size: cover;
+    margin-right:50px;
+    padding: 100px;
+    /* background-position: center; */
+    /* background-repeat: no-repeat; */
+    */ */
+    .hero-section{
+        min-height: 100vh;
+    }
+  .hero-style{
+    display: none;
+  }
+   /* .Display-block{
+    display: block;
+  } */
+   /* .cover-pic{
+    display: none; */
+   
+  
+  /* .fa-arrow-right{
+   /* display: none; */
+    /* font-size: 100px;
+   color:#2E4455;
+    position: relative;
+    right: -132px;
+    top: 296px;
+    opacity: 1; */ 
+  /* } */
+    /* .fa-arrow-left{
+      /* display: none; */
+     /* font-size: 100px;
+   color:#2E4455;
+    position: relative;
+    left: 1051px;
+    top:310px;
+   opacity: 1;
+    } */ 
+        
+
+
+
+.text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+     text-align: center;
+    justify-content: center;
+    align-items: center; 
+   z-index: 2;
+   padding: 10px;
+    /* margin-top: 30px; */
+    color:rgb(37, 37, 37);
+    font-size :15px;
+}
+.btn{
+     cursor:pointer;
+    padding: 12px 24px;
+    border-radius: 36px;
+    margin-top: 12px;
+    color: white;
+    background-color: #428BCA;
+    border: none;
+   
+    
+}
+.display-block{
+    display: none;
+}
+    .text-center{
+        text-align: center;
+        padding-top: 24px;
+        margin-top: 24px;
+    }
+/* .margin-left{
+    margin-left: 120px;
+} */
+p{
+    font-size: 25px;
+    /* margin-top: 15px; */
+    color: #777;
+}
+.margin-left img{
+    border-radius: 12px;
+}
+/* .margin-left {
+    position: relative;
+    bottom: 200px;
+} */
+/* .before-true::before{
+    content:" " ;
+    border-radius: 20%;
+    position: absolute;
+    top: 120px;
+    
+    color: aliceblue;
+    background-color: #428BCA;
+} */
+/* .space-around{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+
+.flex-direction p{
+    margin-bottom: 180px;
+
+}
+.margin-left p{
+    font-size: 20px;
+    color: #2E4455;
+}
+.flex-direction{
+    justify-content: center;
+    align-items: center; */
+    /* flex-direction: column; */
+
+  /* .margin-none{
+    position:relative;
+    bottom: 100px;
+} */
+ h2{
+    font-size: 50px;
+ }
+ .about-list{
+    list-style: none;
+    padding: 0;
+}
+
+.about-list li{
+    margin-bottom: 15px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.about-list li::before{
+    content: "✓";
+    color: #428BCA;
+    font-weight: bold;
+}
+
+.video-box{
+    position: relative;
+}
+
+.play-btn{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 70px;
+    height: 70px;
+    background: #428BCA;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    transition: .3s;
+}
+
+.play-btn:hover{
+    transform: translate(-50%,-50%) scale(1.1);
+}
+ 
+ 
+ .text-img img , #img{
+    border-radius:20px;
+ }
+  
+ .text-img{
+    margin-top: 50px;
+    padding-left: 12px;
+ }
+ /* .padding-left{
+   position: relative;
+   left: 395px;
+   bottom: 6px;
+
+ } */
+
+.font-color{
+    color:black;
+    font-size: 20px;
+
+}
+
+.space-between{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    box-shadow:10px 10px 10px solid #2E4455; 
+    /* background-color:#F5F5F5; */
+    margin-top: 5px;
+    gap: 12px;
+
+}
+#div-color:hover{
+    color: aliceblue;
+    background-color: #428BCA;
+    transition-duration: 0.6s;
+    /* position: relative;
+    bottom: 5px; */
+    transform: translate(-5%);
+    margin-top: 10px;
+    
+}
+#div-color{
+    border: 1px solid white;
+    background-color: #F5F5F5;
+   /* box-shadow: 100px 10px 0px solid black; */
+   width: 100%;
+   flex-wrap: wrap;
+}
+.div-color{
+    text-align: center;
+    background-color:#F5F5F5 ;
+    margin-top: 50px;
+    /* width: 22%; */
+    flex-wrap: wrap;
+    font-size: 35px;
+    align-items: center;
+    justify-content: space-between;
+    /* aspect-ratio: 1/1; */
+    /* gap: 3px; */
+    
+   
+}
+.fa-face-smile,.fa-solid,.fa-image,.fa-searchengin{
+    /* text-align: center; */
+    font-size: 35px;
+    position: relative;
+    bottom: 10px;
+}
+.fa-face-smile:hover,.fa-solid:hover,.fa-image:hover,.fa-searchengin:hover{
+    color: #428BCA;
+}
+
+
+.hover-color:hover{
+    color:#428BCA;
+    transition-duration: 0.6s;
+}
+.fa-wave-square, .fa-wifi, .fa-tv ,.fa-message ,.fa-book ,.fa-square-check{
+    /* border: 1px solid black; */
+    /* padding: 6px 12px;
+    border-radius: 20%; */
+    position: relative;
+    bottom: 20px;
+    color: #428BCA;
+}
+.group-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    gap: 12px;
+}
+.active-btn{
+    color:white;
+background-color: #428BCA;
+}
+button{
+    padding:11px 28px;
+    border: none;
+    color:black;
+}
+button:hover{
+    background-color: #428BCA;
+color:white ;
+}
+/* .img-1  {
+    margin-top:12px ;
+    margin-left: 24px;
+   position: relative;
+    display: inline-block;
+}
+.img-2 {
+    position: relative;
+    bottom: 300px ;
+    left: 15px;
+        display: inline-block;
+
+}
+.img-3{
+    position: relative;
+    right: 290px;
+            display: inline-block;
+
+}
+.img-4{
+
+    float : right;
+    clear: both;
+     position: relative;
+      bottom: 500px;
+       right: 100px;
+       display: inline-block;
+}
+.img-5{
+    position: relative;
+    top:450px;
+    right: 90px;
+    display: inline-block;
+}
+.img-6{
+    position: relative;
+    top: 50px;
+    display: inline-block;
+}
+.img-7{
+                position: relative; 
+                left: 605px;
+                top: -300px;
+                display: inline-block;  
+                /* هنا في الديف كله معناه ان الصور تبقى على نفس التصميم زي مل عملت  */
+
+/* } */ */
+#portfolio{
+    padding: 40px;
+}
+
+
+
+/* PORTFOLIO GRID */
+
+.portfolio-container{
+    padding: 20px;
+}
+
+.portfolio-grid{
+    columns: 3;
+    column-gap: 20px;
+}
+
+
+
+/* TABLET + MOBILE */
+
+@media(max-width:992px){
+
+    .portfolio-grid{
+        columns: 1;
+    }
+
+}
+
+
+
+
+/* PORTFOLIO ITEM */
+
+.portfolio-item{
+    position: relative;
+    overflow: visible;
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+    break-inside: avoid;
+}
+
+
+
+/* IMAGE */
+
+.portfolio-item img{
+    width: 100%;
+    display: block;
+height: auto;
+    border-radius: 15px;
+object-fit: cover;
+    transition: 0.4s;
+}
+
+
+
+/* IMAGE SIZES */
+
+.large img{
+    height: 500px;
+    object-fit: cover;
+}
+
+.medium img{
+    height: 350px;
+    object-fit: cover;
+}
+
+.small img{
+    height: 250px;
+    object-fit: cover;
+}
+
+
+
+/* IMAGE HOVER */
+
+.portfolio-item:hover img{
+    transform: scale(1.05);
+}
+
+
+
+/* OVERLAY */
+
+.overlay{
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(0,0,0,0.55);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    opacity: 0;
+    transition: 0.4s;
+
+    border-radius: 15px;
+}
+
+
+.portfolio-item:hover .overlay{
+    opacity: 1;
+}
+
+
+
+/* TEXT */
+
+.overlay h3{
+    color: white;
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+    transform: translateY(-20px);
+
+    transition: 0.4s;
+}
+
+
+.overlay p{
+    color: white;
+
+    font-size: 16px;
+
+    transform: translateY(-20px);
+
+    transition: 0.4s;
+}
+
+
+
+/* TEXT ANIMATION */
+
+.portfolio-item:hover .overlay h3,
+.portfolio-item:hover .overlay p{
+
+    transform: translateY(0);
+
+}
+
+
+
+/* ICONS */
+
+.icons{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+
+.icons i{
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    background-color: white;
+    color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-size: 18px;
+}
+
+
+
+
+
+.icons i:hover{
+    transform: scale(1.1);
+}
+
+
+
+/* IMAGE POPUP */
+
+.popup{
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0,0,0,0.9);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 99999;
+}
+
+
+.popup img{
+    width: 80%;
+    max-width: 700px;
+height: auto;
+object-fit: contain;
+    border-radius: 15px;
+}
+
+
+
+/* DETAILS MODAL */
+
+.details-modal{
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0,0,0,0.8);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 10000;
+}
+
+
+.details-box{
+    background-color: rgb(35, 46, 135);
+
+    width: 90%;
+    max-width: 500px;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    position: relative;
+}
+
+
+.details-box img{
+    width: 100%;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+}
+
+
+
+/* CLOSE BUTTON */
+
+.close-btn{
+    position: fixed;
+
+    top: 15px;
+    right: 20px;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    background-color: #680507;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+
+    color: rgb(140, 9, 9);
+
+    cursor: pointer;
+z-index: 100000;
+    transition: 0.3s;
+}
+
+
+.close-btn:hover{
+    background-color: #e62225;
+}
+
+/* .img-1{
+    
+    
+} */
+.img-1 img ,.img-2 img ,.img-3 img ,.img-4 img ,.img-5 img ,.img-6 img ,.img-7 img {
+    display:block;
+    text-align: center;
+}
+/* before hoverالديف الاخص النص اللي عاوزاه يختفي */
+.img-1 .text-hover , .img-2 .text-hover ,.img-3 .text-hover ,.img-4 .text-hover ,.img-5 .text-hover ,.img-6 .text-hover ,.img-7 .text-hover {
+    opacity: 0;                       
+    /* الوضوح يختفي */
+    transition: 0.3s ease;
+    position: absolute;
+    /* لازم absolute */
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+/* padding: 5px 10px; */
+    background-color: white;
+    color: #2E4455;
+width: 100%;
+height: 100px;
+display: flex;
+justify-content: space-around;
+gap: 6px;
+padding-top: 12px;
+}
+/* after hover لما اعمل هوفر على الديف الصورة النص يبان  */
+.img-1:hover .text-hover ,.img-2:hover .text-hover ,.img-3:hover .text-hover ,.img-4:hover .text-hover ,.img-5:hover .text-hover ,.img-6:hover .text-hover ,.img-7:hover .text-hover {
+    opacity: 1;
+    /* الوضوح تمام */
+   
+}
+.fa-searchengin{
+    padding-top: 15px;
+}
+/* #img-6{
+    margin-left: 12px;
+}
+#img-7{
+    margin-left: 12px;
+} */
+ .margin-top{
+    padding-bottom: 60px;
+ }
+ 
+ 
+
+ .team-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: .4s;
+}
+
+.team-card img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.team-card:hover{
+    transform: translateY(-10px);
+}
+
+.team-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 80px;
+    background: rgba(66,139,202,0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    opacity: 0;
+    transition: .4s;
+}
+
+.team-card:hover .team-overlay{
+    opacity: 1;
+}
+
+.team-overlay a{
+    color: white;
+    font-size: 24px;
+}
+
+.team-info{
+    padding: 20px;
+    text-align: center;
+}
+
+.team-info h4{
+    margin-bottom: 8px;
+}
+ input{
+    display: block;
+    color: #432e55;
+    padding: 6px 12px;
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+    border: 1px solid #777;
+    
+ }
+#name , #email{
+    margin: 25px;
+   
+}
+.input-flex{
+     display: flex;
+    justify-content: space-between;
+}
+#subject{
+    width: 100%;
+    height:50px;
+}
+input:hover{
+    border: 1px solid #428BCA;
+    transition-duration: 0.3s;
+   ;
+}
+#arrow{
+    /* float: right; */
+    color:white ;
+    padding: 6px;
+    position: fixed;
+    bottom: 220px;
+    right: 20px;
+    background-color: #9ea7af;
+    border-radius: 1px;
+    display:none;
+}
+.main-btn{
+    padding-top: 12px;
+}
+@media(min-width:320px)  {
+      .portfolio-item{
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width:768px){
+
+
+
+h2{
+font-size:32px;
+}
+
+
+ .display-flex,
+  .space-between,
+  .team-img,
+  .input-flex{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .text{
+    font-size: 16px;
+    width: 90%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+  }
+
+  .text h1{
+    font-size: 28px;
+  }
+
+  p{
+    font-size: 18px;
+    color: rgb(4, 22, 140);
+  }
+
+  .pic-1 img,
+  .pic-2 img,
+  .pic-3 img{
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  #img,
+  .text-img img{
+    width: 100%;
+    height: auto;
+  }
+
+  .img-1,
+  .img-2,
+  .img-3,
+  .img-4,
+  .img-5,
+  .img-6,
+  .img-7{
+    position: static;
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  .img-1 img,
+  .img-2 img,
+  .img-3 img,
+  .img-4 img,
+  .img-5 img,
+  .img-6 img,
+  .img-7 img{
+    width: 100%;
+    height: auto;
+  }
+
+  #ul{
+    margin: 0;
+    padding: 0;
+  }
+
+  .text-par{
+    margin: 0;
+    text-align: center;
+  }
+  .carousel img{
+    height: 60vh;
+    object-fit: cover;
+  }
+ 
+}
+
+ 
+
